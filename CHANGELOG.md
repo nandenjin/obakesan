@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.2.7](https://github.com/nandenjin/obakesan/compare/v0.2.6...v0.2.7) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency vue to v3.5.45 ([57ee381](https://github.com/nandenjin/obakesan/commit/57ee38109ec0bacf6c30c0b3d4f69ec64a24a70a))
+* **deps:** update dependency vue to v3.5.46 ([8f83d30](https://github.com/nandenjin/obakesan/commit/8f83d30ee7e08ab86a9067e72aa5db4562da9e0a))
+* **deps:** update dependency vue to v3.5.47 ([fe783fd](https://github.com/nandenjin/obakesan/commit/fe783fd66d8a667ffe5a9992bc229c9103401783))
+
 ## [0.2.6](https://github.com/nandenjin/obakesan/compare/v0.2.5...v0.2.6) (2026-11-09)
 
 
